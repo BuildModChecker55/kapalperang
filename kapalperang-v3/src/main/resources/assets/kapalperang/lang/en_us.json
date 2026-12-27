@@ -1,0 +1,13 @@
+{
+  "entity.kapalperang.warship": "Kapal Siluman",
+  "entity.kapalperang.rival_ship": "Kapal Musuh",
+  "entity.kapalperang.shell": "Amunisi",
+  "item.kapalperang.warship_egg": "Kapal Siluman",
+  "item.kapalperang.rival_egg": "Kapal Musuh",
+  "block.kapalperang.hatch": "Palka Keluar",
+  "block.kapalperang.console": "Konsol Perbaikan",
+  "category.kapalperang": "Kapal Perang",
+  "key.kapalperang.gun": "Tembak Meriam",
+  "key.kapalperang.missile": "Tembak Misil",
+  "key.kapalperang.torpedo": "Tembak Torpedo"
+}

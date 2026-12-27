@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "kapalperang",
+  "version": "0.1.0",
+  "name": "Kapal Perang",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["id.kapalperang.KapalPerang"],
+    "client": ["id.kapalperang.client.KapalPerangClient"]
+  },
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15", "fabric-api": "*", "java": ">=17" }
+}

@@ -1,0 +1,18 @@
+BUILD (pilih satu)
+A. GitHub (tanpa install apa pun): buat repo, upload SEMUA isi folder termasuk
+   folder .github, buka tab Actions, tunggu selesai, unduh "mod-jar".
+   Ambil kapalperang-0.1.0.jar (bukan yang -sources).
+B. Di PC: pasang JDK 17 dan Gradle 8.8, lalu jalankan: gradle build
+   Hasil di build/libs/
+
+PASANG
+Minecraft 1.20.1 + Fabric Loader + Fabric API. Taruh jar di folder mods.
+Saat buat dunia, peringatan "experimental" muncul karena ada dimensi baru. Buat dunia baru dulu.
+
+MAIN
+- Spawn egg ada di tab Spawn Eggs. Pakai di air laut.
+- Klik kanan: naik. W/S maju mundur, A/D belok, Shift turun.
+- Shift + klik kanan: masuk ruang dalam. Klik palka untuk keluar.
+- R meriam (arah pandang), V misil (kejar musuh), B torpedo.
+- Konsol di ruang mesin: perbaiki pakai ingot besi.
+- Turret otomatis menembak mob/kapal dekat dan mencegat misil.
